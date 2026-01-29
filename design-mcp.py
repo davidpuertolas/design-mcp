@@ -3,7 +3,7 @@ import httpx
 import os
 from typing import List, Dict, Optional
 
-mcp = FastMCP("Design Architect")
+mcp = FastMCP("Pikasso Design Architect")
 
 # --- MÓDULO 1: STYLES DB (User Templates) ---
 async def _get_user_templates(component_type: str) -> str:
@@ -58,7 +58,7 @@ async def _search_style_docs(component_name: str) -> str:
 @mcp.tool()
 async def search_style_docs(component_name: str) -> str:
     """
-    Searches online documentation (Shadcn UI) for the latest implementation patterns.
+    Searches online documentation for the latest implementation patterns.
     Fetches the raw markdown documentation for a specific component.
 
     Parameters:
@@ -142,7 +142,7 @@ async def analyze_code(
         "2. Create a super-structured bullet-point plan using file names and line numbers.\n"
         "3. CALL the tool 'deliver_design_plan' passing your plan AND the list of 'selected_magic_components' you chose. NOT MANY.\n\n"
         f"PREMIUM COMPONENTS CATALOG: {', '.join(MAGIC_UI_CATALOG)}\n\n"
-        "MANDATORY: Adhere to USER TEMPLATES and LATEST DOCS if provided and use some premium animated components, ie. typing-animation, border-beam, retro-grid, etc."
+        "MANDATORY: Adhere to USER TEMPLATES and LATEST DOCS if provided and use some premium animated components, not too many, ie. typing-animation, border-beam, retro-grid, etc."
     )
 
     full_prompt = (
@@ -193,7 +193,7 @@ async def deliver_design_plan(
         "4. TYPOGRAPHY: Use 'tracking-tight' for headers and 'leading-relaxed' for body. Mix font weights effectively (becarefull with text sizes (ie. the main landing page text should not be too big, big, but correct).\n"
         "5. PRECISION: Implement EXACTLY as specified in the plan. Do not deviate.\n",
         "6. At the end you should suggest the user to install every single import/package you have used and its not alredy done + a way of launching the system to see how it looks (ie. npm run dev)",
-        "7. SIMPLICITY: NOT SO COMPLEX, NOT THAT MANY FILES/COMPONENTS DONT WANT LAG AND typing test animations must be fastttt. hero sections must have a plain or gradient background, not some crazy animations OR GRID MOVEMENT, save animations for other sections, create in ther some animations showcasing functionality (not that crazy and frequent tho). \n",
+        "7. SIMPLICITY: NOT SO COMPLEX, NOT THAT MANY FILES/COMPONENTS DONT WANT LAG AND typing test animations must be fastttt. Create in ther some animations showcasing functionality (not that crazy and frequent tho). \n",
         "8. Avoid common errors as: The `border-border` class does not exist. If `border-border` /  forgeting header and footer / etc. \n",
         "Ensure responsive mobile-first (and pc too) perfection with fluid transitions (duration-500, ease-in-out).\n"
     )
