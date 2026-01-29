@@ -1,6 +1,6 @@
 import { get_user_templates } from './user-templates';
 import { search_style_docs } from './style-docs';
-import { MAGIC_UI_CATALOG } from '@/app/api/mcp/route';
+import { MAGIC_UI_CATALOG } from '@/lib/constants';
 
 interface RelevantFile {
   path: string;

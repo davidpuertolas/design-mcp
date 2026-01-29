@@ -1,4 +1,4 @@
-import { MAGIC_UI_CATALOG } from '@/app/api/mcp/route';
+import { MAGIC_UI_CATALOG } from '@/lib/constants';
 
 export async function fetch_magic_ui_docs(component_name: string): Promise<string> {
   const url = `https://magicui.design/docs/components/${component_name}.md`;
