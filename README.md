@@ -2,7 +2,7 @@
 
 ![MCP Server](static/mcp.png)
 
-MCP (Model Context Protocol) server for architectural design that helps maintain design consistency across your entire project, design top-notch interfaces with normal prompting, and transforms junior developers into seniors.
+MCP (Model Context Protocol) server for architectural design that helps maintain design consistency across your entire project, design top-notch interfaces with normal prompting, and transforms junior developers into seniors. 
 
 ## What does this server do?
 
