@@ -42,13 +42,21 @@ export async function POST(request: NextRequest) {
             tools: {
               listChanged: true
             },
-            logging: {}
+            logging: {} // Ya declaramos logging, VS Code lo usa
           },
           serverInfo: {
             name: 'Design Architect',
             version: '1.0.0',
           },
         },
+        id: id,
+      });
+    }
+
+    if (method === 'logging/setLevel') {
+      return NextResponse.json({
+        jsonrpc: '2.0',
+        result: {},
         id: id,
       });
     }
