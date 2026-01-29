@@ -110,7 +110,7 @@ export default function Home() {
                 gradient: 'from-[#FFD700]/20 to-transparent'
               },
               {
-                title: 'Turn Juniors to Seniors',
+                title: 'Turn Juniors into Seniors',
                 desc: 'Turn every PR into a masterclass with real-time design guidance.',
                 gradient: 'from-blue-500/20 to-transparent'
               },
@@ -121,7 +121,7 @@ export default function Home() {
               },
               {
                 title: 'Legacy Modernization',
-                desc: 'Instantly upgrade outdated UIs to modern 2025 standards.',
+                desc: 'Instantly upgrade outdated UIs to modern 2026 standards.',
                 gradient: 'from-emerald-500/20 to-transparent'
               }
             ].map((item, i) => (
