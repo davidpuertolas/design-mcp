@@ -1,0 +1,27 @@
+{
+  "name": "pikasso-mcpp",
+  "version": "1.0.1",
+  "description": "Install Pikasso MCP server to Cursor, VS Code and Windsurf",
+  "main": "index.js",
+  "bin": {
+    "pikasso-mcp": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "cursor",
+    "vscode",
+    "windsurf",
+    "pikasso",
+    "design",
+    "ai"
+  ],
+  "author": "Pikasso Design",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "conf": "^10.2.0"
+  }
+}
