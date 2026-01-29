@@ -13,7 +13,7 @@ export default function Home() {
   }
 
   return (
-    <main className="min-h-screen bg-black text-[#D0F6FF] flex flex-col items-center justify-center relative overflow-hidden">
+    <main className="min-h-screen bg-black text-[#D0F6FF] flex flex-col items-center relative overflow-x-hidden pb-20">
       
       {/* Abstract Art Elements (Pikasso Vibe - Refined) */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -44,7 +44,7 @@ export default function Home() {
         </svg>
       </div>
 
-      <div className="container mx-auto max-w-4xl px-4 relative z-20 flex flex-col items-center">
+      <div className="container mx-auto max-w-4xl px-4 relative z-20 flex flex-col items-center pt-20">
         
         {/* Backed by Y Combinator Badge */}
         <div className="mb-6">
@@ -95,6 +95,56 @@ export default function Home() {
             </button>
           </div>
         </div>
+
+        {/* Use Cases Section */}
+        <section className="relative w-full max-w-6xl mt-16 mb-20">
+          <h2 className="text-center text-xs font-light tracking-[0.3em] uppercase text-gray-500 mb-12">
+            Use Cases &darr;
+          </h2>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/10 border border-white/10 rounded-lg overflow-hidden">
+            {[
+              {
+                title: 'System Enforcement',
+                desc: 'Automatically maintain design consistency across thousands of files.',
+                gradient: 'from-[#FFD700]/20 to-transparent'
+              },
+              {
+                title: 'Turn Juniors to Seniors',
+                desc: 'Turn every PR into a masterclass with real-time design guidance.',
+                gradient: 'from-blue-500/20 to-transparent'
+              },
+              {
+                title: 'Rapid Prototyping',
+                desc: 'Go from abstract idea to production-ready components in seconds.',
+                gradient: 'from-purple-500/20 to-transparent'
+              },
+              {
+                title: 'Legacy Modernization',
+                desc: 'Instantly upgrade outdated UIs to modern 2025 standards.',
+                gradient: 'from-emerald-500/20 to-transparent'
+              }
+            ].map((item, i) => (
+              <div key={i} className="group relative bg-black p-10 hover:bg-white/[0.02] transition-colors duration-500">
+                <div className={`absolute inset-0 bg-gradient-to-br ${item.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-500`}></div>
+                <div className="relative z-10">
+                  <h3 className="text-xl font-medium text-white mb-3 group-hover:text-[#FFD700] transition-colors">
+                    {item.title}
+                  </h3>
+                  <p className="text-sm text-gray-500 leading-relaxed max-w-sm">
+                    {item.desc}
+                  </p>
+                </div>
+                {/* Minimal Arrow Icon */}
+                <div className="absolute bottom-10 right-10 opacity-0 group-hover:opacity-100 transform translate-x-[-10px] group-hover:translate-x-0 transition-all duration-300">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFD700" strokeWidth="1">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
 
       </div>
       
