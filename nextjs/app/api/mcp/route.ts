@@ -39,14 +39,17 @@ export async function POST(request: NextRequest) {
         result: {
           protocolVersion: '2024-11-05',
           capabilities: {
-            tools: {},
+            tools: {
+              listChanged: true
+            },
+            logging: {}
           },
           serverInfo: {
             name: 'Design Architect',
             version: '1.0.0',
           },
         },
-        id: id || null,
+        id: id,
       });
     }
 
