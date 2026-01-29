@@ -22,6 +22,10 @@ npx pikasso-mcp@latest
 
 Ready to use! 🚀
 
+## Why Next.js?
+
+The Next.js version (`nextjs/` folder) is available for **free online hosting**! Deploy it to Vercel (or any serverless platform) and keep your MCP server running 24/7 without managing servers. The scalable production version is the Python script (`design-mcp.py`), which you can deploy on your own infrastructure (EC2, VPS, etc.) for full control and unlimited scaling.
+
 ## Local Execution
 
 ```bash
