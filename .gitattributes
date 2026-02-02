@@ -1,3 +1,8 @@
 *.tsx linguist-detectable=false
 nextjs/** linguist-vendored
+nextjs/**/*.ts linguist-vendored
+nextjs/**/*.tsx linguist-vendored
+nextjs/**/*.js linguist-vendored
+nextjs/**/*.jsx linguist-vendored
+nextjs/**/*.json linguist-vendored
 
