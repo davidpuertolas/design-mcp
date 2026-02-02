@@ -1,5 +1,5 @@
 {
-  "name": "pikasso-mcpp",
+  "name": "pikasso-mcp",
   "version": "1.0.1",
   "description": "Install Pikasso MCP server to Cursor, VS Code and Windsurf",
   "main": "index.js",
