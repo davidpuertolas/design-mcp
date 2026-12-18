@@ -49,7 +49,7 @@ export default function Home() {
         {/* Backed by Y Combinator Badge */}
         <div className="mb-6">
           <div className="group flex items-center gap-x-3 rounded-full border border-white/5 bg-white/[0.02] px-5 py-2 backdrop-blur-sm transition-all hover:border-[#FFD700]/40 hover:bg-white/[0.05]">
-            <span className="text-xs font-light tracking-wider text-gray-500 uppercase">Backed by</span>
+            <span className="text-xs font-light tracking-wider text-gray-500 uppercase">Almost Backed by</span>
             <div className="flex items-center gap-x-2">
               <div className="flex h-4 w-4 items-center justify-center rounded-[1px] bg-[#F26522]">
                 <span className="font-sans text-[10px] font-bold text-white leading-none mt-[1px]">Y</span>
